@@ -1,9 +1,7 @@
 Cadastro de conta-contábil (Manter)
 
 1)	Setup> Financeiro> Flexfields> Chave> Valores
-Cadastro de conta contábil para os livros fiscais: ES Brasil Fiscal e HP Servicos Fiscal
- 
-
+Cadastro de conta contábil para os livros fiscais: 
  
 
 Para alterar a descrição basta 
